@@ -1,0 +1,21 @@
+{
+  "name": "jsonflow",
+  "version": "1.0.0",
+  "description": "JSON multi-tool MCP server — convert JSON↔CSV, JSON↔YAML, validate, diff, and path-query",
+  "author": "AgentPay Labs",
+  "license": "MIT",
+  "runtime": "python",
+  "entrypoint": "server.py",
+  "tools": [
+    "json_to_csv",
+    "csv_to_json",
+    "json_to_yaml",
+    "yaml_to_json",
+    "json_validate",
+    "json_diff",
+    "json_query"
+  ],
+  "repository": "https://github.com/Rumblingb/jsonflow",
+  "keywords": ["json", "csv", "yaml", "convert", "validate", "diff", "query"],
+  "category": "Data & Format"
+}

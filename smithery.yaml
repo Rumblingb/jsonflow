@@ -1,0 +1,21 @@
+name: jsonflow
+version: 1.0.0
+description: JSON multi-tool MCP server — convert JSON↔CSV, JSON↔YAML, validate, diff, and path-query
+author: AgentPay Labs
+license: MIT
+runtime: python
+runtime_version: "3.11"
+entrypoint: server.py
+tools:
+  - json_to_csv
+  - csv_to_json
+  - json_to_yaml
+  - yaml_to_json
+  - json_validate
+  - json_diff
+  - json_query
+pricing:
+  free_limit: 50
+  pro_key: PROL_AGENTPAY_DEMO
+  stripe: https://buy.stripe.com/placeholder-jsonflow
+  monthly: $9/mo
